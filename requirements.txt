@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+langchain
+langchain-core
+langchain-openai
+langchain-mcp-adapters
+python-a2a
+mysql-connector-python
+pymilvus
+requests
+schedule
+pytz
